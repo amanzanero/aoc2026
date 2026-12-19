@@ -1,4 +1,26 @@
+# Dependencies
 node_modules/
-# AoC asks that puzzle inputs not be shared publicly
+
+# Puzzle inputs: AoC asks that inputs not be shared publicly
 inputs/
+input.txt
+input*.txt
+*.input
+
+# Secrets (session cookie)
 .env
+.env.*
+!.env.example
+
+# Build / tooling output
+dist/
+coverage/
+*.tsbuildinfo
+.eslintcache
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
