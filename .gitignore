@@ -1,0 +1,4 @@
+node_modules/
+# AoC asks that puzzle inputs not be shared publicly
+inputs/
+.env

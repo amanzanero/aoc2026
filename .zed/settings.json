@@ -1,0 +1,31 @@
+// Project settings for Zed: ESLint fixes + Prettier on save.
+{
+  "languages": {
+    "TypeScript": {
+      "format_on_save": "on",
+      "formatter": [
+        { "code_action": "source.fixAll.eslint" },
+        {
+          "external": {
+            "command": "./node_modules/.bin/prettier",
+            "arguments": ["--stdin-filepath", "{buffer_path}"]
+          }
+        }
+      ]
+    },
+    "JavaScript": {
+      "format_on_save": "on",
+      "formatter": [
+        { "code_action": "source.fixAll.eslint" },
+        {
+          "external": {
+            "command": "./node_modules/.bin/prettier",
+            "arguments": ["--stdin-filepath", "{buffer_path}"]
+          }
+        }
+      ]
+    },
+    "JSON": { "format_on_save": "on", "formatter": "prettier" },
+    "JSONC": { "format_on_save": "on", "formatter": "prettier" }
+  }
+}

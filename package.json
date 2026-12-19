@@ -1,0 +1,25 @@
+{
+  "name": "aoc2026",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "new": "tsx --env-file-if-exists=.env scripts/new.ts",
+    "day": "tsx --env-file-if-exists=.env scripts/run.ts",
+    "dev": "tsx watch --env-file-if-exists=.env scripts/run.ts",
+    "test": "tsx --test 'src/**/*.test.ts'",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "check": "tsc --noEmit && eslint . && prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.76.0"
+  }
+}
