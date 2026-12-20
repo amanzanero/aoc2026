@@ -6,7 +6,7 @@
     "new": "tsx --env-file-if-exists=.env scripts/new.ts",
     "day": "tsx --env-file-if-exists=.env scripts/run.ts",
     "dev": "tsx watch --env-file-if-exists=.env scripts/run.ts",
-    "test": "tsx --test 'src/**/*.test.ts'",
+    "test": "tsx scripts/test.ts",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "format": "prettier --write .",
